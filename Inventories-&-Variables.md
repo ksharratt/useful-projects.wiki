@@ -7,7 +7,7 @@ Seperate vars from inheretence structure, Inventories provide our groups and inh
 
 Use inventory folder
 
-```
+```cli
 project/inventory/inventory-prod.yml
 project/inventory/inventory-test.yml
 ```
@@ -25,7 +25,7 @@ inventory       = ./inventory/
 All hirecical layout is managed in the inventory. Split out configurations that shouldn't be loaded together, `--limit` is not always reliable as per above.
 
 **inventory/inventory-prod.yml**
-```
+```yaml
 all:
     hosts:
         host-one:
