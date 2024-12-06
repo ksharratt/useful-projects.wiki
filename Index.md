@@ -1,3 +1,1 @@
-# Index
-
 [[Ansible]]
