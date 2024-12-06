@@ -1,5 +1,3 @@
-# Inventories & Variables | Ansible
-
 Ansible is very flexible with how you apply variables to groups or devices. This is the approach that has worked best of me, after much trail and error with alternatives.
 
 Seperate vars from inheretence structure, Inventories provide our groups and inheretence, while group and host vars directories provide variables to that structure. Keeping these seperat will make things easier to troubleshoot when something isn't working.
